@@ -224,7 +224,7 @@ app.MapPost("/auth/registro-ong", async (HttpContext ctx, AuthService auth) =>
     var nombreOrg = form["nombreOrg"].ToString();
     var emailInstitucional = form["emailInstitucional"].ToString();
     var cuit = form["cuit"].ToString();
-    var email = form["email"].ToString();
+    var email = emailInstitucional; // la ONG ingresa con su email institucional
     var password = form["password"].ToString();
     var confirm = form["confirm"].ToString();
 
